@@ -55,7 +55,7 @@ async function loadEvents() {
                 <p><strong>Time:</strong> ${event.time}</p>
                 <p><strong>Location:</strong> ${event.location}</p>
                 <p>${event.description}</p>
-                <a href="${event.website}" target="_blank" rel="noopener noreferrer">More Information</a>
+                <a href="${event.website}" target="_blank" rel="noopener noreferrer">More information about ${event.name}</a>
             `;
 
             eventsContent.appendChild(card);
