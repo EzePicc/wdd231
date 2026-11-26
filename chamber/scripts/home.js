@@ -73,7 +73,7 @@ loadEvents();
 const currentWeather = document.querySelector("#current-weather");
 const weatherForecast = document.querySelector("#weather-forecast");
 
-const apiKey = "TU_NUEVA_API_KEY";
+const apiKey = "a48b8060d41acd04f5e2c547e70eaedf";
 const latitude = -34.6500;
 const longitude = -58.5667;
 
@@ -86,8 +86,7 @@ async function getWeather() {
         const currentResponse = await fetch(currentURL);
         const forecastResponse = await fetch(forecastURL);
 
-        if (!currentResponse.ok || !forecastResponse.ok) 
-        {
+        if (!currentResponse.ok || !forecastResponse.ok) {
             throw new Error("Unable to retrieve weather data");
         }
         const currentData = await currentResponse.json();
