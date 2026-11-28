@@ -1,0 +1,159 @@
+:root {
+    --dark-blue: #14314e;
+    --light-blue: #b2daea;
+    --white: #ffffff;
+    --text: #161616;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    color: var(--text);
+    background-color: var(--light-blue);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+}
+
+section {
+    background-color: var(--white);
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--dark-blue);
+    font-family: "Poppins", sans-serif;
+    border-bottom: 2px solid var(--light-blue);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    color: var(--dark-blue);
+    font-family: "Poppins", sans-serif;
+}
+
+p, li {
+    font-size: 1rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+.color-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.color-box {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    border: 1px solid #948f8f;
+    border-radius: 6px;
+}
+
+.dark-blue {
+    background-color: #14314e;
+}
+
+.light-blue {
+    background-color: #b2daea;
+}
+
+.white {
+    background-color: #ffffff;
+}
+
+.color-item h3 {
+    margin-top: 0;
+}
+
+.font-example {
+    background-color: var(--light-blue);
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border-radius: 6px;
+}
+
+.poppins {
+    font-family: "Poppins", sans-serif;
+}
+
+.open-sans {
+    font-family: "Open Sans", sans-serif;
+}
+
+.wireframe {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 1rem auto 2rem;
+    border: 1px solid #948f8f;
+}
+
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 1.25rem;
+    }
+
+    .color-item {
+        flex-direction: column;
+    }
+
+    .color-box {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+    }
+}
