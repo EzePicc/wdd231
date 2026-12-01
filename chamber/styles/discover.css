@@ -6,6 +6,7 @@
     border-radius: 6px;
     text-align: center;
 }
+
 .visitor-message p {
     margin: 0;
 }
@@ -16,7 +17,7 @@
     padding: 20px;
 }
 
-.discover-main > h1 {
+.discover-main>h1 {
     margin: 20px 0;
     text-align: center;
 }
@@ -48,4 +49,119 @@
         "card7"
         "card8";
     gap: 20px;
+}
+
+.discover-card {
+    background-color: white;
+    border: 1px solid #e1d7d7;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.discover-card h2 {
+    margin: 0 0 15px;
+}
+
+.discover-card figure {
+    margin: 0;
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.discover-card address {
+    margin-top: 12px;
+    font-style: normal;
+    font-weight: bold;
+    color: #142a42;
+}
+
+.discover-card p {
+    margin: 12px 0;
+    flex-grow: 1;
+}
+
+.discover-card button {
+    align-self: flex-start;
+    background-color: #142a42;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background-color: #daa947;
+    color: #142a42;
+}
+
+.discover-card:nth-child(1) {
+    grid-area: card1;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: card2;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: card3;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: card4;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: card5;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: card6;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: card7;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: card8;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "card1 card1"
+            "card2 card3"
+            "card4 card5"
+            "card6 card6"
+            "card7 card8";
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "card1 card1 card2 card3"
+            "card4 card5 card5 card6"
+            "card7 card8 card8 card6";
+    }
+
+    .discover-card img {
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.04);
+        filter: brightness(1.08);
+    }
 }
