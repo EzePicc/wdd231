@@ -1,0 +1,51 @@
+.visitor-message {
+    background-color: #142a42;
+    color: white;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    text-align: center;
+}
+.visitor-message p {
+    margin: 0;
+}
+
+.discover-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.discover-main > h1 {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.discover-intro {
+    margin-bottom: 25px;
+}
+
+.discover-intro h2 {
+    margin-bottom: 10px;
+    border-bottom: 2px solid #daa947;
+    padding-bottom: 8px;
+}
+
+.discover-intro p {
+    margin: 0;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+    gap: 20px;
+}
