@@ -4,34 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Discover - Ramos Mejía Business Community</title>
-
     <meta name="description"
-        content="Discover places, historic buildings, churches, and public spaces in Ramos Mejía to enjoy with family and loved ones.">
-
+        content="Discover historical, cultural, religious, and public places of interest in Ramos Mejía, Buenos Aires.">
     <meta name="author" content="Ezequiel Piccardo">
 
-    <link rel="icon" href="images/favicon.png" type="image/png">
+    <title>Discover | Ramos Mejía Business Community</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
-    <meta property="og:title" content="Discover Ramos Mejía">
-    <meta property="og:description"
-        content="Explore places of interest, culture, history, and community spaces in Ramos Mejía.">
-
-    <meta property="og:image" content="https://ezepicc.github.io/wdd231/chamber/images/logo.png">
-    <meta property="og:url" content="https://ezepicc.github.io/wdd231/chamber/discover.html">
-    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
     <link rel="stylesheet" href="styles/discover.css">
 
-    <script src="scripts/navigation.js" defer></script>
     <script type="module" src="scripts/discover.js"></script>
 </head>
 
@@ -45,97 +32,73 @@
                 <span>Ramos Mejía Business Community</span>
             </a>
 
-            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
-                Menu
+            <button id="menu-button" aria-label="Open navigation menu">
+                ☰
             </button>
 
             <nav id="navigation">
-
                 <ul>
                     <li>
                         <a href="index.html">Home</a>
                     </li>
-
                     <li>
                         <a href="directory.html">Directory</a>
                     </li>
-
                     <li>
                         <a href="join.html">Join</a>
                     </li>
-
                     <li>
-                        <a href="discover.html" class="active" aria-current="page">
-                            Discover More
-                        </a>
+                        <a href="discover.html" class="active">Discover More</a>
                     </li>
                 </ul>
-
             </nav>
 
         </div>
     </header>
-
 
     <main class="discover-main">
 
         <h1>Discover Ramos Mejía</h1>
 
         <section class="visitor-message" aria-live="polite">
-            <p id="visit-message"></p>
+            <p id="visitor-message"></p>
         </section>
 
-
         <section class="discover-intro">
-
             <h2>Places of Interest</h2>
 
             <p>
                 Explore some of the historical, cultural, religious, and public spaces
                 that make Ramos Mejía a unique experience.
             </p>
-
         </section>
 
-
-        <section id="discover-grid" class="discover-grid" aria-label="Places of interest">
-        </section>
+        <section id="discover-grid" class="discover-grid"></section>
 
     </main>
 
-
     <footer>
 
-        <div class="footer-contact">
+        <h2>Ramos Mejía Business Community</h2>
 
-            <h2>Ramos Mejía Business Community</h2>
+        <p>Email: info@ramosmejiabusiness.example</p>
 
-            <p>
-                Email: info@ramosmejiabusiness.example
-            </p>
-
-        </div>
-
+        <p>Ezequiel Piccardo - WDD 231</p>
 
         <div class="footer-development">
-
             <p>
-                Ezequiel Piccardo - WDD 231
-            </p>
-
-            <p>
-                &copy; <span id="current-year"></span>
-                Ramos Mejía Business Community
+                © Ramos Mejía Business Community
             </p>
 
             <p>
                 Last Modified:
                 <span id="last-modified"></span>
             </p>
-
         </div>
 
     </footer>
+
+    <script src="scripts/navigation.js"></script>
 
 </body>
 

@@ -1,12 +1,11 @@
 import { places } from "../data/discover.mjs";
+
 const discoverGrid = document.querySelector("#discover-grid");
 
 function displayPlaces() {
-
     discoverGrid.innerHTML = "";
 
-    places.forEach((place, index) => {
-
+    places.forEach((place) => {
         const card = document.createElement("article");
 
         card.classList.add("discover-card");
@@ -32,27 +31,20 @@ function displayPlaces() {
         `;
 
         discoverGrid.appendChild(card);
-    })
+    });
 }
 
 function displayVisitMessage() {
-
-    const visitMessage = document.querySelector("#visit-message");
+    const visitMessage = document.querySelector("#visitor-message");
 
     const currentVisit = Date.now();
-
     const lastVisit = localStorage.getItem("lastVisit");
 
     if (!lastVisit) {
-
         visitMessage.textContent =
-
             "Welcome! Let us know if you have any questions.";
-
     } else {
-
         const elapsedTime = currentVisit - Number(lastVisit);
-
         const millisecondsPerDay = 1000 * 60 * 60 * 24;
 
         const daysSinceVisit = Math.floor(
@@ -60,20 +52,14 @@ function displayVisitMessage() {
         );
 
         if (daysSinceVisit < 1) {
-
             visitMessage.textContent =
                 "Back so soon! Awesome!";
-
         } else if (daysSinceVisit === 1) {
-
             visitMessage.textContent =
                 "You last visited 1 day ago.";
-
         } else {
-
             visitMessage.textContent =
-                "You last visited ${daysSinceVisit} days ago.";
-
+                `You last visited ${daysSinceVisit} days ago.`;
         }
     }
 
@@ -81,20 +67,15 @@ function displayVisitMessage() {
 }
 
 function displayFooterInformation() {
-
     document.querySelector("#current-year").textContent =
-
         new Date().getFullYear();
 
     document.querySelector("#last-modified").textContent =
-
         new Date(document.lastModified).toLocaleString("en-US", {
             dateStyle: "long"
         });
 }
 
 displayPlaces();
-
 displayVisitMessage();
-
 displayFooterInformation();
