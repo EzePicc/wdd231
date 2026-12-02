@@ -16,7 +16,9 @@ function displayPlaces() {
             <figure>
                 <img src="images/${place.image}"
                     alt="${place.name}"
-                    loading="lazy">
+                    loading="lazy"
+                    width="300"
+                    height="200">
             </figure>
 
             <address>
