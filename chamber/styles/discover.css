@@ -5,6 +5,7 @@
     margin-bottom: 25px;
     border-radius: 6px;
     text-align: center;
+    min-height: 44px;
 }
 
 .visitor-message p {
@@ -38,6 +39,7 @@
     margin: 0;
     line-height: 1.5;
 }
+
 .discover-grid {
     display: grid;
     grid-template-columns: 1fr;
