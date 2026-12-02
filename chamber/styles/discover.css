@@ -24,14 +24,13 @@
 
 .discover-intro {
     margin-bottom: 25px;
-    min-height: 120px;
+
 }
 
 .discover-intro h2 {
     margin-bottom: 10px;
     border-bottom: 2px solid #daa947;
     padding-bottom: 8px;
-    line-height: 1.2;
 }
 
 .discover-intro p {
