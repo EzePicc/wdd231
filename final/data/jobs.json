@@ -9,7 +9,11 @@
         "type": "Full-time",
         "level": "Entry-level",
         "description": "Provide administrative support, organize schedules, manage emails, and assist with daily business operations.",
-        "skills": ["Organization", "Communication", "Google Workspace"]
+        "skills": [
+            "Organization",
+            "Communication",
+            "Google Workspace"
+        ]
     },
     {
         "id": 2,
@@ -21,7 +25,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Assist with website development, fix bugs, and collaborate with the development team.",
-        "skills": ["HTML", "CSS", "JavaScript"]
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
     },
     {
         "id": 3,
@@ -33,7 +41,11 @@
         "type": "Part-time",
         "level": "Entry-level",
         "description": "Respond to customer questions, solve basic issues, and provide support through email and chat.",
-        "skills": ["English", "Communication", "Problem Solving"]
+        "skills": [
+            "English",
+            "Communication",
+            "Problem Solving"
+        ]
     },
     {
         "id": 4,
@@ -45,7 +57,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Support daily operations, update records, prepare reports, and coordinate administrative tasks.",
-        "skills": ["Excel", "Organization", "Attention to Detail"]
+        "skills": [
+            "Excel",
+            "Organization",
+            "Attention to Detail"
+        ]
     },
     {
         "id": 5,
@@ -57,7 +73,11 @@
         "type": "Freelance",
         "level": "Entry-level",
         "description": "Enter, review, and organize information in digital databases while maintaining accuracy.",
-        "skills": ["Excel", "Data Entry", "Attention to Detail"]
+        "skills": [
+            "Excel",
+            "Data Entry",
+            "Attention to Detail"
+        ]
     },
     {
         "id": 6,
@@ -69,7 +89,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Coordinate administrative activities, manage documents, and support internal teams.",
-        "skills": ["Organization", "Microsoft Office", "Communication"]
+        "skills": [
+            "Organization",
+            "Microsoft Office",
+            "Communication"
+        ]
     },
     {
         "id": 7,
@@ -81,7 +105,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Help customers troubleshoot technical problems and provide assistance with software and digital tools.",
-        "skills": ["Technical Support", "Problem Solving", "English"]
+        "skills": [
+            "Technical Support",
+            "Problem Solving",
+            "English"
+        ]
     },
     {
         "id": 8,
@@ -93,7 +121,11 @@
         "type": "Part-time",
         "level": "Entry-level",
         "description": "Respond to customer inquiries through email and maintain accurate support records.",
-        "skills": ["Writing", "Communication", "Customer Service"]
+        "skills": [
+            "Writing",
+            "Communication",
+            "Customer Service"
+        ]
     },
     {
         "id": 9,
@@ -105,7 +137,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Assist project managers with task tracking, scheduling, documentation, and team coordination.",
-        "skills": ["Project Management", "Organization", "Excel"]
+        "skills": [
+            "Project Management",
+            "Organization",
+            "Excel"
+        ]
     },
     {
         "id": 10,
@@ -117,7 +153,11 @@
         "type": "Freelance",
         "level": "Entry-level",
         "description": "Review digital information, identify errors, and ensure content follows quality guidelines.",
-        "skills": ["Attention to Detail", "Research", "English"]
+        "skills": [
+            "Attention to Detail",
+            "Research",
+            "English"
+        ]
     },
     {
         "id": 11,
@@ -129,7 +169,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Build responsive user interfaces and collaborate with designers to improve website experiences.",
-        "skills": ["HTML", "CSS", "JavaScript"]
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
     },
     {
         "id": 12,
@@ -141,7 +185,11 @@
         "type": "Full-time",
         "level": "Junior",
         "description": "Help customers use digital services, answer questions, and maintain positive customer relationships.",
-        "skills": ["Communication", "Customer Service", "Problem Solving"]
+        "skills": [
+            "Communication",
+            "Customer Service",
+            "Problem Solving"
+        ]
     },
     {
         "id": 13,
@@ -153,7 +201,11 @@
         "type": "Full-time",
         "level": "Intermediate",
         "description": "Analyze operational data, prepare reports, and identify opportunities to improve business processes.",
-        "skills": ["Excel", "Data Analysis", "Problem Solving"]
+        "skills": [
+            "Excel",
+            "Data Analysis",
+            "Problem Solving"
+        ]
     },
     {
         "id": 14,
@@ -165,7 +217,11 @@
         "type": "Part-time",
         "level": "Entry-level",
         "description": "Manage incoming calls, schedule appointments, and provide administrative assistance remotely.",
-        "skills": ["Communication", "Organization", "Customer Service"]
+        "skills": [
+            "Communication",
+            "Organization",
+            "Customer Service"
+        ]
     },
     {
         "id": 15,
@@ -177,6 +233,10 @@
         "type": "Freelance",
         "level": "Entry-level",
         "description": "Provide basic IT assistance, document technical issues, and help users resolve common computer problems.",
-        "skills": ["IT Support", "Troubleshooting", "Communication"]
+        "skills": [
+            "IT Support",
+            "Troubleshooting",
+            "Communication"
+        ]
     }
 ]

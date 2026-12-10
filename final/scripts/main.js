@@ -1,10 +1,10 @@
+import { getJobs } from "./jobs-data.js";
 const menuButton = document.querySelector("#menu-button");
 
 const mainNav = document.querySelector("#main-nav");
 
 if (menuButton && mainNav) {
-    menuButton.addEventListener("click", () => 
-    {
+    menuButton.addEventListener("click", () => {
         const isOpen = mainNav.classList.toggle("open");
 
         menuButton.setAttribute("aria-expanded", isOpen);
@@ -12,18 +12,14 @@ if (menuButton && mainNav) {
     });
 }
 
-const featuredJobsContainer = document.querySelector("#featured-jobs-container");
 
-async function loadFeaturedJobs() 
-{
+const featuredJobsContainer = document.querySelector(
+    "#featured-jobs-container"
+);
+
+async function loadFeaturedJobs() {
     try {
-        const response = await fetch("data/jobs.json");
-
-        if (!response.ok) {
-            throw new Error("Failed to load jobs");
-        }
-
-        const jobs = await response.json();
+        const jobs = await getJobs();
 
         featuredJobsContainer.innerHTML = jobs.slice(0, 3).map((job) => `
             <article class="job-card">
@@ -34,8 +30,13 @@ async function loadFeaturedJobs()
                 <p><strong>Type:</strong> ${job.type}</p>
             </article>
         `).join("");
-    } catch (error) {
-        featuredJobsContainer.innerHTML = "<p>Unable to load featured jobs.</p>";
+
+    }
+    catch (error) {
+        console.error("Error loading featured jobs:", error);
+
+        featuredJobsContainer.innerHTML =
+            "<p>Unable to load featured jobs.</p>";
     }
 }
 

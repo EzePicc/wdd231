@@ -1,3 +1,4 @@
+import { getJobs } from "./jobs-data.js";
 
 const jobsContainer = document.querySelector("#jobs-container");
 const searchInput = document.querySelector("#search-input");
@@ -6,27 +7,32 @@ const typeFilter = document.querySelector("#type-filter");
 const jobDialog = document.querySelector("#job-dialog");
 const jobDetails = document.querySelector("#job-details");
 const closeDialog = document.querySelector("#close-dialog");
+const menuButton = document.querySelector("#menu-button");
+const mainNav = document.querySelector("#main-nav");
+
+if (menuButton && mainNav) {
+    menuButton.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "Close" : "Menu";
+    });
+}
 
 let allJobs = [];
 
 let savedJobs = [];
 
 try {
-    savedJobs = JSON.parse(localStorage.getItem("savedJobs"))  ||[];
+    savedJobs = JSON.parse(localStorage.getItem("savedJobs")) || [];
 } catch (error) {
     console.error("Error reading saved jobs:", error);
+    savedJobs = [];
 }
 
 async function loadJobs() {
     try {
-        const response = await fetch("data/jobs.json");
-
-        if (!response.ok) {
-            throw new Error("Could not load jobs data.");
-        }
-
-        allJobs = await response.json();
-
+        allJobs = await getJobs();
         displayJobs(allJobs);
 
     } catch (error) {
@@ -59,7 +65,9 @@ function displayJobs(jobs) {
             </button>
 
             <button class="save-job" data-id="${job.id}">
-                ${savedJobs.includes(job.id) ? "Remove Favorite" : "Save Job"}
+                ${savedJobs.includes(job.id)
+            ? "Remove Favorite"
+            : "Save Job"}
             </button>
         </article>
     `).join("");
@@ -73,7 +81,7 @@ function showJobDetails(id) {
     }
 
     jobDetails.innerHTML = `
-        <h2>${job.title}</h2>
+        <h2 id="job-dialog-title">${job.title}</h2>
         <p><strong>Company:</strong> ${job.company}</p>
         <p><strong>Category:</strong> ${job.category}</p>
         <p><strong>Salary:</strong> ${job.salary}</p>
@@ -115,7 +123,9 @@ function saveJob(id) {
     const jobId = Number(id);
 
     if (savedJobs.includes(jobId)) {
-        savedJobs = savedJobs.filter((savedId) => savedId !== jobId);
+        savedJobs = savedJobs.filter(
+            (savedId) => savedId !== jobId
+        );
     } else {
         savedJobs.push(jobId);
     }

@@ -26,6 +26,7 @@ nav,
 button {
     font-family: "Poppins", sans-serif;
 }
+
 h1 {
     color: var(--dark-blue);
     margin-bottom: 1rem;
@@ -35,6 +36,7 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
 header {
     background-color: var(--dark-blue);
     color: var(--white);
@@ -77,6 +79,10 @@ header {
     border-top: 1px solid rgba(255, 255, 255, 0.186);
 }
 
+#main-nav a {
+    transition: background-color 0.2s, color 0.2s;
+}
+
 #main-nav a:hover,
 #main-nav a.active {
     background-color: var(--light-blue);
@@ -115,12 +121,19 @@ section h2 {
     max-width: 600px;
     margin: 0 auto 1.5rem;
 }
+
 .jobs-intro {
     text-align: center;
     padding: 2rem 1rem;
 }
+
 .jobs-intro h1 {
     font-size: 2rem;
+}
+
+#job-dialog {
+    max-height: 85vh;
+    overflow-y: auto;
 }
 
 .button {
@@ -176,6 +189,7 @@ button:focus-visible {
     outline: 3px solid #e89f22;
     outline-offset: 3px;
 }
+
 input,
 select {
     font-family: "Open Sans", sans-serif;
@@ -184,6 +198,7 @@ select {
     border: 1px solid #b8c2cc;
     border-radius: 6px;
 }
+
 input:focus-visible,
 select:focus-visible {
     outline: 3px solid #e89f22;
@@ -272,6 +287,68 @@ select:focus-visible {
 
 #job-dialog button:focus-visible,
 .job-card button:focus-visible {
-    outline: 3px solid #e9c46a; 
+    outline: 3px solid #e9c46a;
     outline-offset: 3px;
+}
+
+.contact-section,
+.form-results {
+    max-width: 700px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section h2,
+.form-results h2 {
+    margin-bottom: 1.5rem;
+    color: var(--dark-blue);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-field label {
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    font-family: "Open Sans", sans-serif;
+    font-size: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #b8c2cc;
+    border-radius: 6px;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.form-results p {
+    margin-bottom: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.form-results .button {
+    margin-top: 1rem;
 }
