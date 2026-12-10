@@ -6,8 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Find remote job opportunities for professionals in Argentina.">
     <meta name="author" content="Ezequiel Piccardo">
+    <meta property="og:title" content="Find Remote Jobs in Argentina | Search&Work">
+    <meta property="og:description" content="Explore remote job opportunities available to candidates in Argentina.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ezepicc.github.io/wdd231/final/images/favicon.png">
+    <meta property="og:url" content="https://ezepicc.github.io/wdd231/final/jobs.html">
+
     <title>Find Jobs | Search&Work</title>
-    <link rel="icon" href="images/favicon.png">
+
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/larger.css">
     <script src="scripts/jobs.js" type="module"></script>
@@ -15,55 +28,66 @@
 
 <body>
     <header>
-        <h1>Search&Work</h1>
-        <nav>
+        <a href="index.html" class="logo">
+            <span>Search&Work</span>
+        </a>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            Menu
+        </button>
+
+        <nav id="main-nav">
             <a href="index.html">Home</a>
-            <a href="jobs.html" aria-current="page">Find Jobs</a>
+            <a href="jobs.html" class="active" aria-current="page">Find Jobs</a>
             <a href="about.html">About</a>
         </nav>
     </header>
 
     <main>
-        <h2>Find Your Next Remote Job</h2>
-        <p>Explore remote job opportunities available to candidates in Argentina.</p>
 
-        
-    <section class="job-filters">
-        <h3>Search Opportunities</h3>
+        <section class="jobs-intro">
+            <h1>Find Your Next Remote Job</h1>
+            <p>Explore remote job opportunities available to candidates in Argentina.</p>
+        </section>
 
-        <label for="search-input">Search by job title or company</label>
-        <input type="search" id="search-input" placeholder="e.g. Virtual Assistant">
+        <section class="job-filters">
+            <h2>Search Opportunities</h2>
 
-        <label for="category-filter">Category</label>
-        <select id="category-filter">
-            <option value="">All Categories</option>
-            <option value="Administration">Administration</option>
-            <option value="Technology">Technology</option>
-            <option value="Customer Support">Customer Support</option>
-            <option value="Operations">Operations</option>
-        </select>
+            <label for="search-input">Search by job title or company</label>
+            <input type="search" id="search-input" placeholder="e.g. Virtual Assistant">
 
-        <label for="type-filter">Job Type</label>
-        <select id="type-filter">
-            <option value="">All Types</option>
-            <option value="Full-time">Full-time</option>
-            <option value="Part-time">Part-time</option>
-            <option value="Freelance">Freelance</option>
-        </select>
-    </section>
+            <label for="category-filter">Category</label>
+            <select id="category-filter">
+                <option value="">All Categories</option>
+                <option value="Administration">Administration</option>
+                <option value="Technology">Technology</option>
+                <option value="Customer Support">Customer Support</option>
+                <option value="Operations">Operations</option>
+            </select>
 
-    <section id="jobs-container">
-        <p>Loading jobs....</p>
-    </section>
-    <dialog id="job-dialog" aria-labelledby="job-dialog-title">
-        <div id="job-details"></div>
-        <button id="close-dialog" type="button">Close</button>
-    </dialog>
+            <label for="type-filter">Job Type</label>
+            <select id="type-filter">
+                <option value="">All Types</option>
+                <option value="Full-time">Full-time</option>
+                <option value="Part-time">Part-time</option>
+                <option value="Freelance">Freelance</option>
+            </select>
+        </section>
+
+        <section id="jobs-container">
+            <p>Loading jobs....</p>
+        </section>
+
+        <dialog id="job-dialog" aria-labelledby="job-dialog-title">
+            <div id="job-details"></div>
+            <button id="close-dialog" type="button">Close</button>
+        </dialog>
+
     </main>
 
     <footer>
         <p>&copy; 2026 Search&Work | Ezequiel Piccardo</p>
+        <a href="#">Video Demonstration</a>
     </footer>
 </body>
-
 </html>

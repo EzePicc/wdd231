@@ -26,6 +26,10 @@ nav,
 button {
     font-family: "Poppins", sans-serif;
 }
+h1 {
+    color: var(--dark-blue);
+    margin-bottom: 1rem;
+}
 
 a {
     text-decoration: none;
@@ -41,8 +45,10 @@ header {
     align-items: center;
 }
 
-.logo h1 {
+.logo {
+    font-family: "Poppins", sans-serif;
     font-size: 1.6rem;
+    font-weight: 700;
 }
 
 #menu-button {
@@ -99,6 +105,7 @@ section h2 {
     border-radius: 12px;
 }
 
+.hero h1,
 .hero h2 {
     font-size: 2rem;
     margin-bottom: 1rem;
@@ -107,6 +114,13 @@ section h2 {
 .hero p {
     max-width: 600px;
     margin: 0 auto 1.5rem;
+}
+.jobs-intro {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+.jobs-intro h1 {
+    font-size: 2rem;
 }
 
 .button {
@@ -162,6 +176,19 @@ button:focus-visible {
     outline: 3px solid #e89f22;
     outline-offset: 3px;
 }
+input,
+select {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1rem;
+    padding: 0.7rem;
+    border: 1px solid #b8c2cc;
+    border-radius: 6px;
+}
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #e89f22;
+    outline-offset: 2px;
+}
 
 #jobs-container {
     display: grid;
@@ -211,6 +238,7 @@ button:focus-visible {
     border-radius: 12px;
     padding: 2rem;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    margin: auto;
 }
 
 #job-dialog::backdrop {
@@ -244,6 +272,6 @@ button:focus-visible {
 
 #job-dialog button:focus-visible,
 .job-card button:focus-visible {
-    outline: 3px solid #e9c46a;
+    outline: 3px solid #e9c46a; 
     outline-offset: 3px;
 }

@@ -8,7 +8,14 @@ const jobDetails = document.querySelector("#job-details");
 const closeDialog = document.querySelector("#close-dialog");
 
 let allJobs = [];
-let savedJobs = JSON.parse(localStorage.getItem("savedJobs")) || [];
+
+let savedJobs = [];
+
+try {
+    savedJobs = JSON.parse(localStorage.getItem("savedJobs"))  ||[];
+} catch (error) {
+    console.error("Error reading saved jobs:", error);
+}
 
 async function loadJobs() {
     try {
@@ -24,13 +31,16 @@ async function loadJobs() {
 
     } catch (error) {
         console.error("Error loading jobs:", error);
-        jobsContainer.innerHTML = "<p>Unable to load jobs. Please try again later.</p>";
+
+        jobsContainer.innerHTML =
+            "<p>Unable to load jobs. Please try again later.</p>";
     }
 }
 
 function displayJobs(jobs) {
     if (jobs.length === 0) {
-        jobsContainer.innerHTML = "<p>No job opportunities available at the moment.</p>";
+        jobsContainer.innerHTML =
+            "<p>No job opportunities available at the moment.</p>";
         return;
     }
 
@@ -88,10 +98,12 @@ function filterJobs() {
             job.company.toLowerCase().includes(searchTerm);
 
         const matchesCategory =
-            selectedCategory === "" || job.category === selectedCategory;
+            selectedCategory === "" ||
+            job.category === selectedCategory;
 
         const matchesType =
-            selectedType === "" || job.type === selectedType;
+            selectedType === "" ||
+            job.type === selectedType;
 
         return matchesSearch && matchesCategory && matchesType;
     });
@@ -113,22 +125,38 @@ function saveJob(id) {
     filterJobs();
 }
 
-searchInput.addEventListener("input", filterJobs);
-categoryFilter.addEventListener("change", filterJobs);
-typeFilter.addEventListener("change", filterJobs);
+if (
+    jobsContainer &&
+    searchInput &&
+    categoryFilter &&
+    typeFilter &&
+    jobDialog &&
+    jobDetails &&
+    closeDialog
+) {
+    searchInput.addEventListener("input", filterJobs);
 
-jobsContainer.addEventListener("click", (event) => {
-    if (event.target.classList.contains("save-job")) {
-        saveJob(event.target.dataset.id);
-    }
+    categoryFilter.addEventListener("change", filterJobs);
 
-    if (event.target.classList.contains("view-details")) {
-        showJobDetails(event.target.dataset.id);
-    }
-});
+    typeFilter.addEventListener("change", filterJobs);
 
-closeDialog.addEventListener("click", () => {
-    jobDialog.close();
-});
+    jobsContainer.addEventListener("click", (event) => {
 
-loadJobs();
+        const detailsButton = event.target.closest(".view-details");
+        const saveButton = event.target.closest(".save-job");
+
+        if (detailsButton) {
+            showJobDetails(detailsButton.dataset.id);
+        }
+
+        if (saveButton) {
+            saveJob(saveButton.dataset.id);
+        }
+    });
+
+    closeDialog.addEventListener("click", () => {
+        jobDialog.close();
+    });
+
+    loadJobs();
+}

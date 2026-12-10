@@ -8,9 +8,20 @@
         content="Learn more about Search&Work, a website designed to help people in Argentina explore remote job opportunities.">
 
     <meta name="author" content="Ezequiel Piccardo">
+    <meta property="og:title" content="About Search&Work | Remote Jobs in Argentina">
+    <meta property="og:description" content="Learn about Search&Work and how it helps people in Argentina explore remote job opportunities.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ezepicc.github.io/wdd231/final/images/favicon.png">
+    <meta property="og:url" content="https://ezepicc.github.io/wdd231/final/about.html">
     <title>About | Search&Work</title>
 
-    <link rel="icon" href="images/favicon.png">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/larger.css">
     <script src="scripts/main.js" type="module"></script>
@@ -19,9 +30,9 @@
 <body>
     <header>
 
-        <div class="logo">
-            <h1>Search&Work</h1>
-        </div>
+        <a href="index.html" class="logo">
+            <span>Search&Work</span>
+        </a>
 
         <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
             Menu
@@ -36,7 +47,8 @@
 
     <main>
         <section class="hero">
-            <h2>About Search&Work</h2>
+            <h1>About Search&Work</h1>
+
             <p>
                 Search&Work is a website designed to help people in Argentina
                 explore remote job opportunities and discover different career options.
@@ -87,6 +99,7 @@
     <footer>
         <p>&copy; 2026 Search&Work | Ezequiel Piccardo</p>
         <a href="attributions.html">Attributions</a>
+        <a href="#">Video Demonstration</a>
     </footer>
 
 </body>
