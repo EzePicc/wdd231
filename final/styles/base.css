@@ -243,7 +243,7 @@ select:focus-visible {
 }
 
 .job-card button:hover {
-    background-color: #457fa3;
+    background-color: #3b6f91;
 }
 
 #job-dialog {
@@ -282,7 +282,7 @@ select:focus-visible {
 }
 
 #close-dialog:hover {
-    background-color: #457b9d;
+    background-color: #3b6f91;
 }
 
 #job-dialog button:focus-visible,
