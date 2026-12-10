@@ -162,3 +162,88 @@ button:focus-visible {
     outline: 3px solid #e89f22;
     outline-offset: 3px;
 }
+
+#jobs-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.job-card {
+    background-color: #ffffff;
+    border: 1px solid #dfe2e6;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+.job-card h3 {
+    color: #1b3458;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.job-card p {
+    margin: 0.6rem 0;
+    line-height: 1.5;
+}
+
+.job-card button {
+    padding: 0.7rem 1rem;
+    margin: 1rem 0.5rem 0 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #12233a;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.job-card button:hover {
+    background-color: #457fa3;
+}
+
+#job-dialog {
+    width: 90%;
+    max-width: 550px;
+    border: none;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+#job-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#job-details h2 {
+    color: #1d3557;
+    margin-top: 0;
+}
+
+#job-details p {
+    line-height: 1.6;
+    margin: 0.8rem 0;
+}
+
+#close-dialog {
+    padding: 0.7rem 1.5rem;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #1d3557;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#close-dialog:hover {
+    background-color: #457b9d;
+}
+
+#job-dialog button:focus-visible,
+.job-card button:focus-visible {
+    outline: 3px solid #e9c46a;
+    outline-offset: 3px;
+}

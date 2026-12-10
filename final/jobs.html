@@ -27,9 +27,38 @@
         <h2>Find Your Next Remote Job</h2>
         <p>Explore remote job opportunities available to candidates in Argentina.</p>
 
-        <section id="jobs-container">
-            <p>Loading jobs...</p>
-        </section>
+        
+    <section class="job-filters">
+        <h3>Search Opportunities</h3>
+
+        <label for="search-input">Search by job title or company</label>
+        <input type="search" id="search-input" placeholder="e.g. Virtual Assistant">
+
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+            <option value="">All Categories</option>
+            <option value="Administration">Administration</option>
+            <option value="Technology">Technology</option>
+            <option value="Customer Support">Customer Support</option>
+            <option value="Operations">Operations</option>
+        </select>
+
+        <label for="type-filter">Job Type</label>
+        <select id="type-filter">
+            <option value="">All Types</option>
+            <option value="Full-time">Full-time</option>
+            <option value="Part-time">Part-time</option>
+            <option value="Freelance">Freelance</option>
+        </select>
+    </section>
+
+    <section id="jobs-container">
+        <p>Loading jobs....</p>
+    </section>
+    <dialog id="job-dialog" aria-labelledby="job-dialog-title">
+        <div id="job-details"></div>
+        <button id="close-dialog" type="button">Close</button>
+    </dialog>
     </main>
 
     <footer>
